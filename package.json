@@ -1,0 +1,26 @@
+{
+  "name": "recipe-page-main",
+  "version": "1.0.0",
+  "description": "Solution to the Recipe page challenge on Frontend Mentor",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChauShunWai/recipe-page-main.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ChauShunWai/recipe-page-main/issues"
+  },
+  "homepage": "https://github.com/ChauShunWai/recipe-page-main#readme",
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.3"
+  }
+}
