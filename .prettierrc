@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    "prettier-plugin-tailwindcss",
+    "prettier-plugin-classnames",
+    "@awmottaz/prettier-plugin-void-html",
+    "prettier-plugin-merge"
+  ],
+  "tailwindStylesheet": "./src/css/style.css"
+}
