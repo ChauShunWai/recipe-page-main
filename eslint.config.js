@@ -45,6 +45,9 @@ export default defineConfig([
       customSyntax: tailwind4,
       tolerant: true,
     },
+    rules: {
+      "css/no-invalid-at-rules": "off",
+    },
   },
   prettier,
 ]);

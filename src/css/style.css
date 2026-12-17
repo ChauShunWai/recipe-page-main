@@ -1,1 +1,56 @@
 @import "tailwindcss";
+
+@font-face {
+  font-family: "Young Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/young-serif/young-serif-v2-latin-regular.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/outfit/Outfit.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --color-rose-50: hsl(330, 100%, 98%);
+  --color-rose-800: hsl(332, 51%, 32%);
+
+  --color-stone-100: hsl(30, 54%, 90%);
+  --color-stone-150: hsl(30, 18%, 87%);
+  --color-stone-600: hsl(30, 10%, 34%);
+  --color-stone-900: hsl(24, 5%, 18%);
+
+  --color-brown-800: hsl(14, 45%, 36%);
+
+  --color-white: hsl(0, 0%, 100%);
+}
+
+@utility text-preset-1 {
+  @apply font-[Young_Serif] text-[40px]/[100%] tracking-normal;
+}
+
+@utility text-preset-2 {
+  @apply font-[Young_Serif] text-[28px]/[100%] tracking-normal;
+}
+
+@utility text-preset-3 {
+  @apply font-[Outfit] text-[20px]/[100%] font-semibold tracking-normal;
+}
+
+@utility text-preset-4 {
+  @apply font-[Outfit] text-[16px]/[150%] tracking-normal;
+}
+
+@utility text-preset-4-bold {
+  @apply font-[Outfit] text-[16px]/[150%] font-bold tracking-normal;
+}
