@@ -36,11 +36,15 @@
 }
 
 @utility text-preset-1 {
-  @apply font-[Young_Serif] text-[40px]/[100%] tracking-normal;
+  @apply font-[Young_Serif] text-[36px]/[100%] font-normal tracking-normal;
+
+  @variant md {
+    @apply text-[40px]/[100%];
+  }
 }
 
 @utility text-preset-2 {
-  @apply font-[Young_Serif] text-[28px]/[100%] tracking-normal;
+  @apply font-[Young_Serif] text-[28px]/[100%] font-normal tracking-normal;
 }
 
 @utility text-preset-3 {
@@ -48,7 +52,7 @@
 }
 
 @utility text-preset-4 {
-  @apply font-[Outfit] text-[16px]/[150%] tracking-normal;
+  @apply font-[Outfit] text-[16px]/[150%] font-normal tracking-normal;
 }
 
 @utility text-preset-4-bold {
