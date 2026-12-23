@@ -29,8 +29,8 @@ Attempt to recreate pixel-perfect recipe page from Figma design.
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/ChauShunWai/recipe-page-main)
-- Live Site URL: [Add live site URL here](https://klaus-recipe-page.netlify.app)
+- Solution URL: [My solution repo](https://github.com/ChauShunWai/recipe-page-main)
+- Live Site URL: [To my live site](https://klaus-recipe-page.netlify.app)
 
 ## My process
 
